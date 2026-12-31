@@ -8,7 +8,8 @@ Overload Party の Google Cloud / Cloudflare / Upstash リソースを Terraform
 
 | レイヤー | 技術 |
 |---|---|
-| インフラ | Terraform, Google Cloud, Cloudflare, Upstash, Cloudsmith |
+| インフラ | Google Cloud, Cloudflare, Upstash, Cloudsmith |
+| IaC | Terraform |
 
 ## ライセンス
 
